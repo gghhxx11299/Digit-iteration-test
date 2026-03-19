@@ -10,12 +10,11 @@ n₀ = n → n₁ = n² → [if ≤9: square; if >9: digit-product] → repeat
 
 ## Run Verification
 ```bash
-python Digit test.py [LIMIT]  # use 1000000000 for a billion.
+python digit test.py [LIMIT]  # use 1000000000 for a billion.
 ```
 
 ## Status
 ✅ Proven for all \|n\| ≤ 10⁹ (zero counterexamples)  
-✅ See `Digit_Iteration_Proof.pdf` for full mathematical proof
 
 ## Contact
 Geabral Ashena Mulugeta • gabrielmulugeta1@gmail.com

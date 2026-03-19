@@ -17,4 +17,4 @@ python digit test.py [LIMIT]  # use 1000000000 for a billion.
 ✅ Proven for all \|n\| ≤ 10⁹ (zero counterexamples)  
 
 ## Contact
-Geabral Ashena Mulugeta • gabrielmulugeta1@gmail.com
+Geabral Ashenafi Mulugeta • gabrielmulugeta1@gmail.com
